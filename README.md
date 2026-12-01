@@ -35,28 +35,24 @@ End-to-end data analytics project analyzing **180,519 order line items** across 
 ## 📁 Project Structure
 
 ```text
-dataco-supply-chain-eda/
+DataCo_Supply_Chain_eda/
 ├── DataCo.ipynb                         # Google Colab notebook (Data Understanding, Cleaning, EDA & Charts)
-├── cleaned_dataco.pbix                  # 6-page interactive Power BI report
+├── DataCo Charts.pbix                   # 6-page interactive Power BI report
 ├── DataCo_Supply_Chain_Analysis.pptx    # 18-slide presentation combining Python EDA + Power BI dashboards
-├── dataco_eda.py                        # Modular Python script version of the cleaning & EDA pipeline
-├── build_pptx.py                        # Script used to generate the 18-slide PowerPoint deck
-├── charts/                              # 8 exported Colab Matplotlib/Seaborn visualizations
-│   ├── colab_chart_01_cell13.png
-│   ├── colab_chart_02_cell17.png
-│   ├── colab_chart_03_cell19.png
-│   ├── colab_chart_04_cell22.png
-│   ├── colab_chart_05_cell25.png
-│   ├── colab_chart_06_cell28.png
-│   ├── colab_chart_07_cell31.png
-│   └── colab_chart_08_cell34.png
-├── dashboards/                          # 6 Power BI report page screenshots
-│   ├── pbi_01_executive.png
-│   ├── pbi_02_finance.png
-│   ├── pbi_03_sales.png
-│   ├── pbi_04_logistics.png
-│   ├── pbi_05_customer.png
-│   └── pbi_06_product.png
+├── colab_chart_01_cell13.png            # Monthly Sales & Profit Trend
+├── colab_chart_02_cell17.png            # Distributions of Key Financial & Logistics Metrics
+├── colab_chart_03_cell19.png            # Correlation Heatmap
+├── colab_chart_04_cell22.png            # Market & Customer Segment Performance
+├── colab_chart_05_cell25.png            # Top 10 Product Categories (Sales vs. Profit)
+├── colab_chart_06_cell28.png            # Shipping Mode Paradox & Delay Boxplot
+├── colab_chart_07_cell31.png            # Discount Margin Erosion & Loss-Making Split
+├── colab_chart_08_cell34.png            # Order Status × Payment Type Fraud Heatmap
+├── pbi_01_executive.png                 # Power BI: Executive Overview
+├── pbi_02_finance.png                   # Power BI: Finance & Profitability
+├── pbi_03_sales.png                     # Power BI: Sales Performance
+├── pbi_04_logistics.png                 # Power BI: Supply Chain & Logistics
+├── pbi_05_customer.png                  # Power BI: Customer Analytics
+├── pbi_06_product.png                   # Power BI: Product & Catalog Performance
 └── README.md
 ```
 
@@ -104,40 +100,40 @@ dataco-supply-chain-eda/
 ### Python EDA (Google Colab)
 | Monthly Sales & Profit Trend | Shipping Mode Paradox |
 | :---: | :---: |
-| ![Monthly Trend](charts/colab_chart_01_cell13.png) | ![Shipping Mode Paradox](charts/colab_chart_06_cell28.png) |
+| ![Monthly Trend](colab_chart_01_cell13.png) | ![Shipping Mode Paradox](colab_chart_06_cell28.png) |
 
 | Discount vs. Profit & Loss Split | Order Status × Payment Fraud Heatmap |
 | :---: | :---: |
-| ![Discount Impact](charts/colab_chart_07_cell31.png) | ![Fraud Heatmap](charts/colab_chart_08_cell34.png) |
+| ![Discount Impact](colab_chart_07_cell31.png) | ![Fraud Heatmap](colab_chart_08_cell34.png) |
 
 <details>
 <summary>View remaining 4 Colab EDA charts (Distributions, Correlation Matrix, Markets & Segments, Top 10 Categories)</summary>
 
 | Distributions | Correlation Matrix |
 | :---: | :---: |
-| ![Distributions](charts/colab_chart_02_cell17.png) | ![Correlation Matrix](charts/colab_chart_03_cell19.png) |
+| ![Distributions](colab_chart_02_cell17.png) | ![Correlation Matrix](colab_chart_03_cell19.png) |
 
 | Market & Segment Performance | Top 10 Categories |
 | :---: | :---: |
-| ![Market & Segment](charts/colab_chart_04_cell22.png) | ![Top 10 Categories](charts/colab_chart_05_cell25.png) |
+| ![Market & Segment](colab_chart_04_cell22.png) | ![Top 10 Categories](colab_chart_05_cell25.png) |
 
 </details>
 
 ### Power BI Dashboards (6 Pages)
 | Executive Overview | Supply Chain & Logistics |
 | :---: | :---: |
-| ![Executive Overview](dashboards/pbi_01_executive.png) | ![Supply Chain & Logistics](dashboards/pbi_04_logistics.png) |
+| ![Executive Overview](pbi_01_executive.png) | ![Supply Chain & Logistics](pbi_04_logistics.png) |
 
 <details>
 <summary>View remaining 4 Power BI dashboard pages (Finance, Sales, Customer, Product & Catalog)</summary>
 
 | Finance & Profitability | Sales Performance |
 | :---: | :---: |
-| ![Finance & Profitability](dashboards/pbi_02_finance.png) | ![Sales Performance](dashboards/pbi_03_sales.png) |
+| ![Finance & Profitability](pbi_02_finance.png) | ![Sales Performance](pbi_03_sales.png) |
 
 | Customer Analytics | Product & Catalog Performance |
 | :---: | :---: |
-| ![Customer Analytics](dashboards/pbi_05_customer.png) | ![Product & Catalog](dashboards/pbi_06_product.png) |
+| ![Customer Analytics](pbi_05_customer.png) | ![Product & Catalog](pbi_06_product.png) |
 
 </details>
 
@@ -154,12 +150,9 @@ dataco-supply-chain-eda/
 ## ▶️ How to Reproduce
 
 ### Option A — Google Colab
-1. Open `DataCo.ipynb` in Google Colab.
+1. Open [DataCo.ipynb](DataCo.ipynb) in Google Colab.
 2. Upload `DataCoSupplyChainDataset.csv` to `/content/`.
 3. Run all cells sequentially.
 
-### Option B — Local Python Script
-```bash
-pip install numpy pandas matplotlib seaborn
-python dataco_eda.py --input "path/to/DataCoSupplyChainDataset.csv" --output-dir "./outputs"
-```
+### Option B — Power BI Report
+Open [DataCo Charts.pbix](DataCo%20Charts.pbix) in Microsoft Power BI Desktop to explore all 6 interactive dashboard pages.
